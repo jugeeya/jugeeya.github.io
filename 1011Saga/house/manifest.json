@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "exporterVersion": "0.2.0",
-  "sceneVersion": "dd5258ac73a3",
+  "sceneVersion": "bb1ba397fdbc",
   "source": {
     "file": "Web.blend",
-    "sha256": "dd5258ac73a3c85a0ec6234fd7c4634d2b771976c80639a905c10b70da0f8287",
+    "sha256": "bb1ba397fdbc8aa660733fa9df2479619ff3d8d5e9b5e7f3b325e0fc09b9c52a",
     "blenderVersion": "5.2.1 LTS"
   },
   "environment": {
@@ -32467,11 +32467,11 @@
         ],
         "reason": "Owner report, 18 Oct 2026 (a missing paver strip in the Exterior from above): the lower yard pavers run to y 13.91, past this room's y 11 edge, so the Exterior clipped them there while the yard reconstruction's ground (BY3 . Ground . Terraces T1-T5) starts at the pavers' own trim line, leaving a strip with no surface (a hole to the page background) behind the rear terrace, x -11 to 4.7, y 11 to 13. This one object is clipped to this wider box instead of the room box (the rear-deck footprintExceptions mechanism, #69); nothing else changes."
       },
-      "asset": "exterior-house-c8226084d684.glb",
-      "assetHash": "c8226084d684cab1172dae9c84e200e0aa8cd1be4fdde8727de5b380730f4b5b",
-      "assetBytes": 23922068,
+      "asset": "exterior-house-0aa470433cbb.glb",
+      "assetHash": "0aa470433cbb2a16eb0fdc51bf5b62dfce4b1df01033b3edbf8db0f9fa9ff4ba",
+      "assetBytes": 24487876,
       "objectCount": 1368,
-      "triangles": 551724,
+      "triangles": 557860,
       "cameras": [
         {
           "id": "exterior-overview",
@@ -33693,6 +33693,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-8a2d5eccf660",
+          "name": "x331 \u00b7 Gate planks \u00b7 walnut wood-grain (PROPOSAL)",
+          "roomId": "exterior-house",
+          "role": null,
+          "color": "#62483e",
+          "roughness": 0.6499999761581421,
+          "metallic": 0.0,
+          "translation": "Base Color source graph baked in UV space; Roughness source graph baked in UV space"
         }
       ]
     }
