@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "exporterVersion": "0.2.0",
-  "sceneVersion": "bb1ba397fdbc",
+  "sceneVersion": "4464bc082f27",
   "source": {
     "file": "Web.blend",
-    "sha256": "bb1ba397fdbc8aa660733fa9df2479619ff3d8d5e9b5e7f3b325e0fc09b9c52a",
+    "sha256": "4464bc082f276799fc042ba818a559ee29a9f58c22547f32ffad4fe4fd887c8d",
     "blenderVersion": "5.2.1 LTS"
   },
   "environment": {
@@ -1425,11 +1425,11 @@
         "Millwork \u00b7 1F \u00b7 Crown \u00b7 Family Room \u00b7 S-01 (x97 split, east of the Game Room)": "trim",
         "Millwork \u00b7 1F \u00b7 Crown \u00b7 Family Room \u00b7 N-01 (x97 split, east of the Game Room)": "trim"
       },
-      "asset": "game-room-7076c3d3f2d5.glb",
-      "assetHash": "7076c3d3f2d543aedd24fbc75856ce21473162b913e919a75f21b743df984618",
-      "assetBytes": 10782816,
+      "asset": "game-room-36f397e4563d.glb",
+      "assetHash": "36f397e4563dbf06a8d8c3a9f02b172db3ab6d5ff0c5e52b51d5d58bc8de2c66",
+      "assetBytes": 10907108,
       "objectCount": 303,
-      "triangles": 110677,
+      "triangles": 111909,
       "cameras": [
         {
           "id": "room-view",
@@ -6204,11 +6204,11 @@
           "reason": "x282: the pier below Door D's arch moulding foot, to its casing's west edge (see the first volume)"
         }
       ],
-      "asset": "family-room-db1aa8ea0f98.glb",
-      "assetHash": "db1aa8ea0f98132e12ec875907f0620ff9364376a3c30ec53c1c28cd2e0bca65",
-      "assetBytes": 16427988,
+      "asset": "family-room-fa025a13f1ea.glb",
+      "assetHash": "fa025a13f1ea06e0551d122d3e6c0874626688ade14ac9867c02cd128405241e",
+      "assetBytes": 16547340,
       "objectCount": 510,
-      "triangles": 309692,
+      "triangles": 310924,
       "cameras": [
         {
           "id": "room-view",
@@ -15553,8 +15553,8 @@
       "variantDefaultOnly": [
         "boiserie-blue-bedroom"
       ],
-      "asset": "entry-697bc8ba9dfc.glb",
-      "assetHash": "697bc8ba9dfc97839d315c6f70dcc789de9264d55cfc2235b2dc9c81ec9e6c00",
+      "asset": "entry-43ee24bf9d35.glb",
+      "assetHash": "43ee24bf9d35eaae499b23da47e9e2649845a109e09abaab2f63dc717a568615",
       "assetBytes": 22346588,
       "objectCount": 695,
       "triangles": 574426,
