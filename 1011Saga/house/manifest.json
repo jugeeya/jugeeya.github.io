@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "exporterVersion": "0.2.0",
-  "sceneVersion": "4464bc082f27",
+  "sceneVersion": "cd8cdac0ad74",
   "source": {
     "file": "Web.blend",
-    "sha256": "4464bc082f276799fc042ba818a559ee29a9f58c22547f32ffad4fe4fd887c8d",
+    "sha256": "cd8cdac0ad74d4931784f2316ec778f4a8e0388f7782399cc2a9529383a8e135",
     "blenderVersion": "5.2.1 LTS"
   },
   "environment": {
@@ -6204,11 +6204,11 @@
           "reason": "x282: the pier below Door D's arch moulding foot, to its casing's west edge (see the first volume)"
         }
       ],
-      "asset": "family-room-fa025a13f1ea.glb",
-      "assetHash": "fa025a13f1ea06e0551d122d3e6c0874626688ade14ac9867c02cd128405241e",
-      "assetBytes": 16547340,
-      "objectCount": 510,
-      "triangles": 310924,
+      "asset": "family-room-b9333ba74197.glb",
+      "assetHash": "b9333ba74197e46fee07f7d14dfcc1005e40322aca31fabc59cccb6d4282b343",
+      "assetBytes": 16589132,
+      "objectCount": 509,
+      "triangles": 311550,
       "cameras": [
         {
           "id": "room-view",
@@ -8525,11 +8525,11 @@
       },
       "displayExposureStops": -1.45,
       "displayExposureJudged": "lx 2026-09-29: by eye at Room view, Cabinet wall: 2 x L16 Gabriella 13.8 cd (were 35 cd stand-ins) (R11 metered -3.6, displayed -1.8); daylight grey mean vs Release 11 in Reviews/2026-09-29/lx/evidence",
-      "asset": "dining-room-b2b98ccd69ff.glb",
-      "assetHash": "b2b98ccd69ffbbac8cb3708a8f9465222c3cc4899ded2a96d01ac7170cc10582",
-      "assetBytes": 10551152,
-      "objectCount": 336,
-      "triangles": 184225,
+      "asset": "dining-room-5d04d5ce9c06.glb",
+      "assetHash": "5d04d5ce9c06b10fad50f74de0e459119a4371bd65729ed57f77b2dbd88519f3",
+      "assetBytes": 10548776,
+      "objectCount": 335,
+      "triangles": 184209,
       "cameras": [
         {
           "id": "room-view",
@@ -12087,11 +12087,11 @@
       },
       "displayExposureStops": -1.75,
       "displayExposureJudged": "k 2026-09-30: by eye at Room view, Island & range and a high floor view: at lx's -0.75 the AquaProof LVP sat in the display shoulder (V .98, planks barely read); at -1.75 the planks, the island marble and the cream cabinets read; the floor's bounce is not the cause (indirectGain 0 changed it by 1%). Sweep in Reviews/2026-09-30/k/plates/k3",
-      "asset": "kitchen-526484a37705.glb",
-      "assetHash": "526484a3770534dd3d3f5a36670ef68ea258a46292e7c7c5c6b9851f65ff5d0c",
-      "assetBytes": 20655092,
-      "objectCount": 663,
-      "triangles": 468146,
+      "asset": "kitchen-d68c288a4449.glb",
+      "assetHash": "d68c288a4449790f075d44a8b8fe12611694ecea2f518e206bf9a6b85ef1f5f8",
+      "assetBytes": 20646448,
+      "objectCount": 660,
+      "triangles": 468066,
       "cameras": [
         {
           "id": "room-view",
