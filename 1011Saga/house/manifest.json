@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "exporterVersion": "0.2.0",
-  "sceneVersion": "cd8cdac0ad74",
+  "sceneVersion": "ba484a45fdb8",
   "source": {
     "file": "Web.blend",
-    "sha256": "cd8cdac0ad74d4931784f2316ec778f4a8e0388f7782399cc2a9529383a8e135",
+    "sha256": "ba484a45fdb82e4614ad7b1eb2399b9a5b9904bbccdabaf89765bde8844a5eff",
     "blenderVersion": "5.2.1 LTS"
   },
   "environment": {
@@ -1425,11 +1425,11 @@
         "Millwork \u00b7 1F \u00b7 Crown \u00b7 Family Room \u00b7 S-01 (x97 split, east of the Game Room)": "trim",
         "Millwork \u00b7 1F \u00b7 Crown \u00b7 Family Room \u00b7 N-01 (x97 split, east of the Game Room)": "trim"
       },
-      "asset": "game-room-36f397e4563d.glb",
-      "assetHash": "36f397e4563dbf06a8d8c3a9f02b172db3ab6d5ff0c5e52b51d5d58bc8de2c66",
-      "assetBytes": 10907108,
-      "objectCount": 303,
-      "triangles": 111909,
+      "asset": "game-room-59ec2134a38e.glb",
+      "assetHash": "59ec2134a38ea7c69eadedcbff9872e54976b0868221b8e543669345d450075b",
+      "assetBytes": 10905848,
+      "objectCount": 302,
+      "triangles": 111923,
       "cameras": [
         {
           "id": "room-view",
@@ -6204,11 +6204,11 @@
           "reason": "x282: the pier below Door D's arch moulding foot, to its casing's west edge (see the first volume)"
         }
       ],
-      "asset": "family-room-b9333ba74197.glb",
-      "assetHash": "b9333ba74197e46fee07f7d14dfcc1005e40322aca31fabc59cccb6d4282b343",
-      "assetBytes": 16589132,
-      "objectCount": 509,
-      "triangles": 311550,
+      "asset": "family-room-c819c6ddcf29.glb",
+      "assetHash": "c819c6ddcf29f7829aa612e25477d028bbb0069be1065fc8af15ad03f3f9a11c",
+      "assetBytes": 16638584,
+      "objectCount": 536,
+      "triangles": 311844,
       "cameras": [
         {
           "id": "room-view",
@@ -6678,6 +6678,16 @@
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength",
           "finishRoom": "game-room"
+        },
+        {
+          "id": "mat-b9f0d3aafe76",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "family-room",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-3c69cdd4ff6e",
@@ -8525,11 +8535,11 @@
       },
       "displayExposureStops": -1.45,
       "displayExposureJudged": "lx 2026-09-29: by eye at Room view, Cabinet wall: 2 x L16 Gabriella 13.8 cd (were 35 cd stand-ins) (R11 metered -3.6, displayed -1.8); daylight grey mean vs Release 11 in Reviews/2026-09-29/lx/evidence",
-      "asset": "dining-room-5d04d5ce9c06.glb",
-      "assetHash": "5d04d5ce9c06b10fad50f74de0e459119a4371bd65729ed57f77b2dbd88519f3",
-      "assetBytes": 10548776,
-      "objectCount": 335,
-      "triangles": 184209,
+      "asset": "dining-room-500469c896ca.glb",
+      "assetHash": "500469c896ca57553e8b012074d7e10dc30f7d589b4323defc50aa954fe9b8b4",
+      "assetBytes": 10563236,
+      "objectCount": 342,
+      "triangles": 184279,
       "cameras": [
         {
           "id": "room-view",
@@ -9024,6 +9034,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-74211ec71b27",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "dining-room",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-91450ef778c2",
@@ -12087,11 +12107,11 @@
       },
       "displayExposureStops": -1.75,
       "displayExposureJudged": "k 2026-09-30: by eye at Room view, Island & range and a high floor view: at lx's -0.75 the AquaProof LVP sat in the display shoulder (V .98, planks barely read); at -1.75 the planks, the island marble and the cream cabinets read; the floor's bounce is not the cause (indirectGain 0 changed it by 1%). Sweep in Reviews/2026-09-30/k/plates/k3",
-      "asset": "kitchen-d68c288a4449.glb",
-      "assetHash": "d68c288a4449790f075d44a8b8fe12611694ecea2f518e206bf9a6b85ef1f5f8",
-      "assetBytes": 20646448,
-      "objectCount": 660,
-      "triangles": 468066,
+      "asset": "kitchen-d7892ca54f3e.glb",
+      "assetHash": "d7892ca54f3ee32ee2555d73d2756fa6078cbf4cdd3c9fc62b54699cdd5080d4",
+      "assetBytes": 20711008,
+      "objectCount": 693,
+      "triangles": 468486,
       "cameras": [
         {
           "id": "room-view",
@@ -12578,6 +12598,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-211a41ddd2c6",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "kitchen",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-731b888110a0",
@@ -15553,11 +15583,11 @@
       "variantDefaultOnly": [
         "boiserie-blue-bedroom"
       ],
-      "asset": "entry-43ee24bf9d35.glb",
-      "assetHash": "43ee24bf9d35eaae499b23da47e9e2649845a109e09abaab2f63dc717a568615",
-      "assetBytes": 22346588,
-      "objectCount": 695,
-      "triangles": 574426,
+      "asset": "entry-84d666c0876d.glb",
+      "assetHash": "84d666c0876d1fe2d3ab15130fc6a7ad2e2fff31e9062b6ef1f4e65294d6860b",
+      "assetBytes": 22426864,
+      "objectCount": 736,
+      "triangles": 574994,
       "cameras": [
         {
           "id": "room-view",
@@ -16090,6 +16120,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-5e7b55c34d1d",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "entry",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-7dd64bd3cc8a",
@@ -16817,11 +16857,11 @@
       ],
       "displayExposureStops": -3.0,
       "displayExposureJudged": "lx 2026-09-29: by eye at Room view, From doorway: L05 Andree 31.83 cd vanity point; -3.0 is the judged-band floor (R11 displayed -1.8); daylight grey mean vs Release 11 in Reviews/2026-09-29/lx/evidence",
-      "asset": "powder-room-22bf127314fb.glb",
-      "assetHash": "22bf127314fb3b905d81b987a462e719cd744d24349728ffca79a3ba00d0df69",
-      "assetBytes": 3967440,
-      "objectCount": 152,
-      "triangles": 47009,
+      "asset": "powder-room-e9583039edda.glb",
+      "assetHash": "e9583039eddaca8b40a92f689c0aba9c0ea2a2c03e224298229675e578fe7819",
+      "assetBytes": 4000980,
+      "objectCount": 168,
+      "triangles": 47241,
       "cameras": [
         {
           "id": "room-view",
@@ -17295,11 +17335,11 @@
       ],
       "displayExposureStops": -1.5,
       "displayExposureJudged": "lx 2026-09-29: by eye at Room view: L13 Bundt 1800 K 23.87 cd replaces a 35 cd J-box (R11 metered -2.0, displayed -1.8); daylight grey mean vs Release 11 in Reviews/2026-09-29/lx/evidence",
-      "asset": "pantry-e1a1a0a4acc9.glb",
-      "assetHash": "e1a1a0a4acc9f57c5ba591dd32dc31e85dc93fc3f88c5612919e3a1d4f7b99d2",
-      "assetBytes": 3653944,
-      "objectCount": 114,
-      "triangles": 30786,
+      "asset": "pantry-e00afafd618c.glb",
+      "assetHash": "e00afafd618cda97aa4f01b13ac854cb280b4f82fd7e1721dec2bb42308a411f",
+      "assetBytes": 3672136,
+      "objectCount": 124,
+      "triangles": 30898,
       "cameras": [
         {
           "id": "room-view",
@@ -17771,11 +17811,11 @@
       ],
       "displayExposureStops": -2.4,
       "displayExposureJudged": "d1 2026-09-28: by eye at Room view (backlit racks no longer wash the room; cabinets read oak)",
-      "asset": "wine-cellar-a8a61d3da213.glb",
-      "assetHash": "a8a61d3da213f594819c61c76f1423775afde18f3f6ea4d933681dab63350ccd",
-      "assetBytes": 7372664,
-      "objectCount": 85,
-      "triangles": 71757,
+      "asset": "wine-cellar-bb4dd9e9bef0.glb",
+      "assetHash": "bb4dd9e9bef0a5f87dad87ec610abb2bdea6ed88fffebf850edf225167e9737f",
+      "assetBytes": 7389228,
+      "objectCount": 93,
+      "triangles": 71869,
       "cameras": [
         {
           "id": "room-view",
@@ -18345,11 +18385,11 @@
         }
       ],
       "displayExposureStops": -2.45,
-      "asset": "loli-bedroom-313a6f9c6b81.glb",
-      "assetHash": "313a6f9c6b812e007008b485a46c249fdf6026e016d610d49c580f083446c230",
-      "assetBytes": 13878064,
-      "objectCount": 265,
-      "triangles": 271049,
+      "asset": "loli-bedroom-ac08a9b3c3cb.glb",
+      "assetHash": "ac08a9b3c3cb4179ecd8831161e3decee7fa9b5678fa2c3a1659ad301d8c2f8b",
+      "assetBytes": 13930764,
+      "objectCount": 291,
+      "triangles": 271449,
       "cameras": [
         {
           "id": "room-view",
@@ -19095,11 +19135,11 @@
       ],
       "displayExposureStops": -2.1,
       "displayExposureJudged": "lx 2026-09-29: by eye at Room view, Vanity: L04 Florena 13.43 cd vanity point; shower marble still reads (R11 d1 -1.5); daylight grey mean vs Release 11 in Reviews/2026-09-29/lx/evidence",
-      "asset": "loli-bathroom-84e941bd5695.glb",
-      "assetHash": "84e941bd5695aab9fa596d95ee96f50e6a936ae48dd441a5189d949d16b113ff",
-      "assetBytes": 4385848,
-      "objectCount": 135,
-      "triangles": 44195,
+      "asset": "loli-bathroom-9534668916f8.glb",
+      "assetHash": "9534668916f8dce9b3f61ab34da3160cfdbda93555345db9d27b595b3acc26b5",
+      "assetBytes": 4411508,
+      "objectCount": 149,
+      "triangles": 44351,
       "cameras": [
         {
           "id": "room-view",
@@ -20239,11 +20279,11 @@
       "variantDefaultOnly": [
         "boiserie-green-bedroom"
       ],
-      "asset": "laundry-168a1699e4fd.glb",
-      "assetHash": "168a1699e4fd7d7d609d03f6867ff5acaa43430459a16895e2502fa77228c3bb",
-      "assetBytes": 3600164,
-      "objectCount": 98,
-      "triangles": 45773,
+      "asset": "laundry-2c72747c00a6.glb",
+      "assetHash": "2c72747c00a6761754c3803620c494dd3810a0b6cbe2bc015843da0bf87b966b",
+      "assetBytes": 3607836,
+      "objectCount": 102,
+      "triangles": 45817,
       "cameras": [
         {
           "id": "room-view",
@@ -20431,6 +20471,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-2f6e260c6539",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "laundry",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-6c3a4e51ebf3",
@@ -21139,11 +21189,11 @@
         "reason": "Enclosing surfaces the room's Look/Walk stations see that neither this export nor a contextRoomIds export draws; derived on candidate-x181 (3d77362dca13) by Reviews/2026-09-23/parallel-closures/verify-sky-sweep/evidence/tools/derive_v2.py [defaults]"
       },
       "displayExposureStops": -0.6,
-      "asset": "primary-bedroom-28549e2f1f5a.glb",
-      "assetHash": "28549e2f1f5aa67b07220e6b390570cd317965408cf040cf86c37a3eb155112d",
-      "assetBytes": 13353208,
-      "objectCount": 391,
-      "triangles": 318141,
+      "asset": "primary-bedroom-ebdf4bd7c03c.glb",
+      "assetHash": "ebdf4bd7c03c4ed27f92116104565e02ebfd4e1dbe91088f833af127142fd1a4",
+      "assetBytes": 13408584,
+      "objectCount": 419,
+      "triangles": 318565,
       "cameras": [
         {
           "id": "room-view",
@@ -21450,6 +21500,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-478b53d1e5ca",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "primary-bedroom",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-b02f452bc5e7",
@@ -21969,11 +22029,11 @@
       "variantDefaultOnly": [
         "boiserie-primary-bedroom"
       ],
-      "asset": "primary-bath-341c0b6bd22a.glb",
-      "assetHash": "341c0b6bd22a66651f9152933f5e552f54b3515c5b200fda724c037fcf023517",
-      "assetBytes": 5322740,
-      "objectCount": 240,
-      "triangles": 91260,
+      "asset": "primary-bath-e99ade3057b2.glb",
+      "assetHash": "e99ade3057b2ccc1d951f5381d59e1aeb8f9e89ea9d337b4eb4fd0a27ae2ac6a",
+      "assetBytes": 5370428,
+      "objectCount": 266,
+      "triangles": 91556,
       "cameras": [
         {
           "id": "room-view",
@@ -22182,6 +22242,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-375ed98d1978",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "primary-bath",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-ba6fbb05b6e1",
@@ -22634,11 +22704,11 @@
         "Slab concrete slab.135"
       ],
       "displayExposureStops": -1.15,
-      "asset": "green-bedroom-831df97ea1fa.glb",
-      "assetHash": "831df97ea1fadfaf2be89c01f185b57549e080dea81c484940234d788fa0006f",
-      "assetBytes": 8060516,
-      "objectCount": 225,
-      "triangles": 129190,
+      "asset": "green-bedroom-2e898cebc4d6.glb",
+      "assetHash": "2e898cebc4d6e6ae8cba4ce3f1c607e00743c38c115ad112df83af588997fb61",
+      "assetBytes": 8099552,
+      "objectCount": 247,
+      "triangles": 129442,
       "cameras": [
         {
           "id": "room-view",
@@ -22867,6 +22937,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-51735ad524c7",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "green-bedroom",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-a6506841534a",
@@ -23221,11 +23301,11 @@
       "variantDefaultOnly": [
         "boiserie-green-bedroom"
       ],
-      "asset": "green-bath-cee024d67b31.glb",
-      "assetHash": "cee024d67b317a3727cd4bd1f2aae6eb85122faa2b3060c84a5409e1620d7d3b",
-      "assetBytes": 3975776,
-      "objectCount": 122,
-      "triangles": 62752,
+      "asset": "green-bath-73a04e3be55a.glb",
+      "assetHash": "73a04e3be55ac6ff2e7aaae2cbef2309abdd3f76cb116c67430e8a34a10b9df2",
+      "assetBytes": 3993336,
+      "objectCount": 132,
+      "triangles": 62872,
       "cameras": [
         {
           "id": "room-view",
@@ -23499,6 +23579,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-910b24a0d9ba",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "green-bath",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-192ccf7d3298",
@@ -24045,11 +24135,11 @@
         "reason": "Enclosing surfaces the room's Look/Walk stations see that neither this export nor a contextRoomIds export draws; derived on candidate-x181 (3d77362dca13) by Reviews/2026-09-23/parallel-closures/verify-sky-sweep/evidence/tools/derive_v2.py [defaults]"
       },
       "displayExposureStops": -1.2,
-      "asset": "blue-bedroom-db7c601cc168.glb",
-      "assetHash": "db7c601cc168cc4a286ea7a70ef43a42a2547058fb3413f1f3b45d14c065b402",
-      "assetBytes": 8939888,
-      "objectCount": 270,
-      "triangles": 138580,
+      "asset": "blue-bedroom-431c6fee86b1.glb",
+      "assetHash": "431c6fee86b124c8b4faeb941220e48a96e5c98d44744d5fba2c562101b53100",
+      "assetBytes": 8995120,
+      "objectCount": 298,
+      "triangles": 139036,
       "cameras": [
         {
           "id": "room-view",
@@ -24178,6 +24268,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-475b5905fb3e",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "blue-bedroom",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-952e5117f3af",
@@ -24672,11 +24772,11 @@
       "variantDefaultOnly": [
         "boiserie-blue-bedroom"
       ],
-      "asset": "blue-bath-41836b0b1d80.glb",
-      "assetHash": "41836b0b1d80d27f845931811eb15aefb9d4f5cb12aef37759ce30026fe4b8c0",
-      "assetBytes": 4374108,
-      "objectCount": 136,
-      "triangles": 63092,
+      "asset": "blue-bath-72ba55ba066d.glb",
+      "assetHash": "72ba55ba066dba923322940eafc9a449aabe0e2f450114c1d4f70aa8464574e0",
+      "assetBytes": 4388408,
+      "objectCount": 144,
+      "triangles": 63184,
       "cameras": [
         {
           "id": "room-view",
@@ -24950,6 +25050,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-a7f5a2d55e46",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "blue-bath",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-6a390ceed794",
@@ -25900,11 +26010,11 @@
         "x247": "x247 pressed 'Site Terrain Site' under the fountain court (to z -0.30): the ground outside the arched windows is now the court paving (top -0.135) and its plinth, named in with the terrain's own x/y clip; the look bounds go down to -0.16 for them (every other name keeps its own clip from -0.10)"
       },
       "displayExposureStops": -0.75,
-      "asset": "office-west-f0ba5fa27243.glb",
-      "assetHash": "f0ba5fa27243eed848249d16ae0d468f2f5e7dd90b202636b52380b2adc04ccd",
-      "assetBytes": 5771472,
-      "objectCount": 158,
-      "triangles": 52516,
+      "asset": "office-west-73c8f2067d67.glb",
+      "assetHash": "73c8f2067d670bc4cd7df720599e94458fa839e203e1a58eb3c7efd4dfd454de",
+      "assetBytes": 5792888,
+      "objectCount": 171,
+      "triangles": 52654,
       "cameras": [
         {
           "id": "room-view",
@@ -26080,6 +26190,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-c1e56229bc33",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "office-west",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-a70444165f63",
@@ -26947,11 +27067,11 @@
         "x247": "x247 pressed 'Site Terrain Site' under the fountain court (to z -0.30): the ground outside the arched windows is now the court paving (top -0.135) and its plinth, named in with the terrain's own x/y clip; the look bounds go down to -0.16 for them (every other name keeps its own clip from -0.10)"
       },
       "displayExposureStops": -1.1,
-      "asset": "office-east-2478b9d9ad04.glb",
-      "assetHash": "2478b9d9ad04dedc90b103b2546313ae9907dbf8e0dea56e72098412f380e0bc",
-      "assetBytes": 5737968,
-      "objectCount": 161,
-      "triangles": 54575,
+      "asset": "office-east-f1460d730550.glb",
+      "assetHash": "f1460d7305502c0bd9f9f2f4e4d0780e26a0362dff1659e7caca108c30316eea",
+      "assetBytes": 5767360,
+      "objectCount": 176,
+      "triangles": 54775,
       "cameras": [
         {
           "id": "room-view",
@@ -28543,11 +28663,11 @@
       },
       "displayExposureStops": -1.45,
       "displayExposureJudged": "lx 2026-09-29: by eye at Room view, Arched windows: 3 x L15 Hathaway 1800 K 21.0 cd (were 35 cd) (R11 metered -2.5, displayed -1.8); daylight grey mean vs Release 11 in Reviews/2026-09-29/lx/evidence",
-      "asset": "office-hall-720158fd3a63.glb",
-      "assetHash": "720158fd3a63ef0c7ba4f5d62b17c76c076924b76262835954139d61cd42430d",
-      "assetBytes": 7340120,
-      "objectCount": 257,
-      "triangles": 143906,
+      "asset": "office-hall-628b876c1f22.glb",
+      "assetHash": "628b876c1f2243b1b84644e801227502651c7883267ec0894409914d76b07129",
+      "assetBytes": 7359236,
+      "objectCount": 267,
+      "triangles": 144030,
       "cameras": [
         {
           "id": "room-view",
@@ -29037,11 +29157,11 @@
         "Loli Closet"
       ],
       "displayExposureStops": -0.15,
-      "asset": "loli-closet-8dbded87f67d.glb",
-      "assetHash": "8dbded87f67d3d5d9ddfbb9370cf44ffd7e258de3df8e67be1d257d81db9a916",
-      "assetBytes": 2282516,
-      "objectCount": 110,
-      "triangles": 19116,
+      "asset": "loli-closet-ac43552e32b7.glb",
+      "assetHash": "ac43552e32b77e226307496b0c654e57b672b0264dcdf801336adc473b604db1",
+      "assetBytes": 2307560,
+      "objectCount": 124,
+      "triangles": 19264,
       "cameras": [
         {
           "id": "room-view",
@@ -29421,11 +29541,11 @@
         "Primary Loli Closet"
       ],
       "displayExposureStops": -0.25,
-      "asset": "primary-loli-closet-0b85eda12f70.glb",
-      "assetHash": "0b85eda12f702e7f8f90f1db288b15399cda3651270dafcab7b4f7ac13a8d22f",
-      "assetBytes": 3523604,
-      "objectCount": 101,
-      "triangles": 24848,
+      "asset": "primary-loli-closet-6e9118ef03be.glb",
+      "assetHash": "6e9118ef03beedd643e82dcda8f5cc2711f41b6fcf49278e6e036a51b0c49e83",
+      "assetBytes": 3549100,
+      "objectCount": 115,
+      "triangles": 24996,
       "cameras": [
         {
           "id": "room-view",
@@ -29611,6 +29731,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-c00e72dc6112",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "primary-loli-closet",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-338236527341",
@@ -29876,11 +30006,11 @@
       "variantDefaultOnly": [
         "boiserie-primary-bedroom"
       ],
-      "asset": "primary-green-closet-fe3de9ea088d.glb",
-      "assetHash": "fe3de9ea088d6f9a80debb46275fb8afb62fc804b0fc6cd45a72699929e1e24f",
-      "assetBytes": 3476900,
-      "objectCount": 86,
-      "triangles": 24181,
+      "asset": "primary-green-closet-1075e3fe7094.glb",
+      "assetHash": "1075e3fe7094e46b61183c68e0f743cf3f81b502be10f97a48042292d42c7e18",
+      "assetBytes": 3494960,
+      "objectCount": 96,
+      "triangles": 24289,
       "cameras": [
         {
           "id": "room-view",
@@ -30056,6 +30186,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-5e185ddb44aa",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "primary-green-closet",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-dd8500ac2cee",
@@ -30282,11 +30422,11 @@
         "boiserie-blue-bedroom",
         "boiserie-green-bedroom"
       ],
-      "asset": "upstairs-closet-west-333e3347ceaa.glb",
-      "assetHash": "333e3347ceaa9a48ed481fbfec9ae032d28dfeb0b44aaee6106098394ee02955",
-      "assetBytes": 2335344,
-      "objectCount": 67,
-      "triangles": 22012,
+      "asset": "upstairs-closet-west-a96234781201.glb",
+      "assetHash": "a962347812015201a4546bed699585914e24b196378eaf682936ad5c31058002",
+      "assetBytes": 2346088,
+      "objectCount": 73,
+      "triangles": 22072,
       "cameras": [
         {
           "id": "room-view",
@@ -30635,6 +30775,16 @@
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
         },
         {
+          "id": "mat-389fe4824fa1",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "upstairs-closet-west",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
+        },
+        {
           "id": "mat-c3d1b77af57e",
           "name": "09 | Paint-02 Whitewash",
           "roomId": "upstairs-closet-west",
@@ -30873,11 +31023,11 @@
         "boiserie-blue-bedroom",
         "boiserie-green-bedroom"
       ],
-      "asset": "upstairs-closet-east-ba132f7e1347.glb",
-      "assetHash": "ba132f7e1347870ff9ff1e25589acd8dbd3f53606a518af8ab4c8c746ed12e73",
-      "assetBytes": 2353664,
-      "objectCount": 77,
-      "triangles": 20622,
+      "asset": "upstairs-closet-east-1b3f648df954.glb",
+      "assetHash": "1b3f648df95410487ae1acbfff5b546a0c43f7b27aea106bb2ea2764e90582b5",
+      "assetBytes": 2385524,
+      "objectCount": 95,
+      "triangles": 20818,
       "cameras": [
         {
           "id": "room-view",
@@ -31003,6 +31153,16 @@
           "roughness": 0.6499999761581421,
           "metallic": 0.0,
           "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-453bf488ddc3",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "upstairs-closet-east",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
         },
         {
           "id": "mat-bc17d1d420c0",
@@ -31295,11 +31455,11 @@
         }
       ],
       "cutawayKeepBelow": 1.3,
-      "asset": "rear-deck-d61d87d4077b.glb",
-      "assetHash": "d61d87d4077b75568b80b9142a97b771a93ceee003bec168a8f5761fbeb97cb9",
-      "assetBytes": 2182160,
-      "objectCount": 95,
-      "triangles": 19509,
+      "asset": "rear-deck-24903a5ef07c.glb",
+      "assetHash": "24903a5ef07c175a1d5ba16aae52cf99b436d63b4616f1eacc362959ec610dba",
+      "assetBytes": 2186580,
+      "objectCount": 97,
+      "triangles": 19533,
       "cameras": [
         {
           "id": "room-view",
@@ -31499,7 +31659,8 @@
       "sourcePaint": "#efecdc",
       "finishDefaults": {
         "walls": "#efecdc",
-        "ceiling": "#efecdc"
+        "ceiling": "#efecdc",
+        "trim": "#efecdc"
       },
       "materials": [
         {
@@ -31723,6 +31884,26 @@
           "translation": "constant source PBR values"
         },
         {
+          "id": "mat-b9b6337e409e",
+          "name": "Paint \u00b7 Behr White Veil (semi-gloss)",
+          "roomId": "rear-deck",
+          "role": "trim",
+          "color": "#efecdc",
+          "roughness": 0.6499999761581421,
+          "metallic": 0.0,
+          "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-5a7630a8f232",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "rear-deck",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
+        },
+        {
           "id": "mat-8fb0ba6333ec",
           "name": "05 | Metal: Stainless Steel*",
           "roomId": "rear-deck",
@@ -31938,11 +32119,11 @@
       "variantDefaultOnly": [
         "boiserie-primary-bedroom"
       ],
-      "asset": "front-balcony-cd8aa0b4c39f.glb",
-      "assetHash": "cd8aa0b4c39f92faf6ff22ac64acf1cc81e3de07426790de084860f238b08094",
-      "assetBytes": 4082200,
-      "objectCount": 156,
-      "triangles": 21815,
+      "asset": "front-balcony-091be6630738.glb",
+      "assetHash": "091be663073849eb71ff44c24792add756f6012d31904c4ae95491d975247824",
+      "assetBytes": 4094980,
+      "objectCount": 163,
+      "triangles": 21891,
       "cameras": [
         {
           "id": "room-view",
@@ -32024,8 +32205,8 @@
       "sourcePaint": "#efecdc",
       "finishDefaults": {
         "walls": "#efecdc",
-        "ceiling": "#efecdc",
-        "trim": "#efecdc"
+        "trim": "#efecdc",
+        "ceiling": "#efecdc"
       },
       "materials": [
         {
@@ -32149,6 +32330,26 @@
           "translation": "constant source PBR values"
         },
         {
+          "id": "mat-8f51e15414e5",
+          "name": "Paint \u00b7 Behr White Veil (semi-gloss)",
+          "roomId": "front-balcony",
+          "role": "trim",
+          "color": "#efecdc",
+          "roughness": 0.6499999761581421,
+          "metallic": 0.0,
+          "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
+        },
+        {
+          "id": "mat-7b1747fbb2b4",
+          "name": "09 | Color: 01 Ceiling White",
+          "roomId": "front-balcony",
+          "role": "trim",
+          "color": "#f3f3f3",
+          "roughness": 0.5,
+          "metallic": 0.0,
+          "translation": "constant source PBR values"
+        },
+        {
           "id": "mat-f082104dabae",
           "name": "05 | Metal: Steel",
           "roomId": "front-balcony",
@@ -32217,16 +32418,6 @@
           "roughness": 0.8500000238418579,
           "metallic": 0.0,
           "translation": "source dielectric/opaque glass parameters"
-        },
-        {
-          "id": "mat-8f51e15414e5",
-          "name": "Paint \u00b7 Behr White Veil (semi-gloss)",
-          "roomId": "front-balcony",
-          "role": "trim",
-          "color": "#efecdc",
-          "roughness": 0.6499999761581421,
-          "metallic": 0.0,
-          "translation": "source paint mean from unlit texture bake; Roughness source graph baked in UV space; source tangent normal and strength"
         },
         {
           "id": "mat-5943fb66d010",
@@ -32467,8 +32658,8 @@
         ],
         "reason": "Owner report, 18 Oct 2026 (a missing paver strip in the Exterior from above): the lower yard pavers run to y 13.91, past this room's y 11 edge, so the Exterior clipped them there while the yard reconstruction's ground (BY3 . Ground . Terraces T1-T5) starts at the pavers' own trim line, leaving a strip with no surface (a hole to the page background) behind the rear terrace, x -11 to 4.7, y 11 to 13. This one object is clipped to this wider box instead of the room box (the rear-deck footprintExceptions mechanism, #69); nothing else changes."
       },
-      "asset": "exterior-house-0aa470433cbb.glb",
-      "assetHash": "0aa470433cbb2a16eb0fdc51bf5b62dfce4b1df01033b3edbf8db0f9fa9ff4ba",
+      "asset": "exterior-house-c1cb2cc24b8f.glb",
+      "assetHash": "c1cb2cc24b8fe065e7908f30c38aac38ad30ae7f057d413dbf0532b4b48e3939",
       "assetBytes": 24487876,
       "objectCount": 1368,
       "triangles": 557860,
